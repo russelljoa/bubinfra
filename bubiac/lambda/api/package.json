@@ -1,0 +1,13 @@
+{
+  "name": "bu-blockchain-api",
+  "version": "1.0.0",
+  "description": "BU Blockchain backend API (Fastify on AWS Lambda).",
+  "main": "index.js",
+  "scripts": {
+    "local": "node local.js"
+  },
+  "dependencies": {
+    "@fastify/aws-lambda": "^4.1.0",
+    "fastify": "^4.26.0"
+  }
+}
