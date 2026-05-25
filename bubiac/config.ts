@@ -52,13 +52,13 @@ export const config: ProjectConfig = {
 
   verifiedEmailDomain: 'bu.edu',
 
-  githubOwner: 'bu-blockchain',         // <-- change to your GitHub org
-  githubRepo: 'website',                // <-- change to your repo name
+  githubOwner: 'russelljoa',         // <-- change to your GitHub org
+  githubRepo: 'bubinfra',                // <-- change to your repo name
   githubBranch: 'main',
 
   githubTokenSecretName: 'bublockchain/github-token',
 
-  billingAlarmThresholdUsd: 50,
+  billingAlarmThresholdUsd: 30,
 
   notificationEmail: 'bub@bu.edu',   // <-- change to a real club inbox
 };
